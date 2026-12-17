@@ -198,8 +198,8 @@ void updateCase(vector<CaseRecord>& records) {
             cout << "Returning to menu.\n";
             return; 
         } else if (updateAtribut == "id") {
-            cout<< "you Cannot edit the ID of a case";
-            break; 
+            cout<< "you Cannot edit the ID of a case\n";
+            continue;
         } else if (updateAtribut == "type") {
             string value = getInput("New type: ");
             if (value == "Menu") {
