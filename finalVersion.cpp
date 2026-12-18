@@ -2,7 +2,7 @@
 #include <fstream>
 #include <string>
 #include <vector>
-#include <cstdlib>
+
 using namespace std;
 
 const string FILE_NAME = "cases.txt";

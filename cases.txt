@@ -1,7 +1,5 @@
 C1001|Theft|12-05-2026|Nasr City|Stolen laptop and backpack from parked sedan|Officer Tariq|Open
-C1002|Fraud|18-06-2026|Maadi|Unauthorized credit card charges at local electronics store|Officer Mona|Under Investigation
 C1003|Vandalism|03-08-2026|Heliopolis|Graffiti sprayed on storefront window overnight|Officer Kareem|Closed
 C1004|Burglary|21-09-2026|New Cairo|Forced entry through back door with missing jewelry|Officer Sara|Open
 C1005|Hit and Run|10-11-2026|Zamalek|Rear-end collision at intersection with driver fleeing scene|Officer Omar|Pending Review
-
-|Hit and Run|10-11-2026|Zamalek|Rear-end collision at intersection with driver fleeing scene|Officer Omar|Pending Review
+C1002|Theft|2008-11-04|maadi|Auto theft on the main road|Officer Maher|Closed
